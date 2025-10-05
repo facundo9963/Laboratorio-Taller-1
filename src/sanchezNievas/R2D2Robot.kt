@@ -1,9 +1,9 @@
 package sanchezNievas
 
+import robocode.JuniorRobot
 import sanchezNievas.estrategas.Adaptativo
 import sanchezNievas.estrategas.EstrategaBase
 import sanchezNievas.estrategias.Strategy
-import robocode.JuniorRobot
 
 class R2D2Robot : JuniorRobot() {
     // Estratega activo y estrategia activa
@@ -51,7 +51,7 @@ class R2D2Robot : JuniorRobot() {
 
     fun alejarDeLaPared() {
         turnTo(hitWallAngle + 180)
-        ahead((fieldHeight + fieldWidth)/8.0)
+        ahead((fieldHeight + fieldWidth)/8)
     }
 
     fun setStrategy(nueva: Strategy) {
